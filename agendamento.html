@@ -1,0 +1,81 @@
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>MTZ Barber </h2>
+            </div>
+            
+<ul class="nav-menu" id="navMenu">
+<li><a href="index.html">Home</a></li>
+<li><a href="index.html">Serviços</a></li>
+<li><a href="agendamento.html">Agendar</a></li>
+<li id="authLink">
+    <a href="login.html">Entrar</a>
+</li>
+</ul>
+        </div>
+    </nav>
+</header>
+
+
+
+<section id="schedule" class="schedule">
+    <div class="container">
+        <h2 class="section-title">Agende seu Horário</h2>
+        <form id="scheduleForm" class="schedule-form">
+            <div class="form-group">
+                <label for="name">Nome Completo *</label>
+                <input type="text" id="name" required>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="phone">Telefone *</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="service">Serviço *</label>
+                    <select id="service" required>
+                        <option value="">Selecione um serviço</option>
+                        <option value="corte">Corte Clássico - R$ 30,00</option>
+                        <option value="barba">Barba Completa - R$ 10,00</option>
+                        <option value="combo">Corte + Barba - R$ 35,00</option>
+                        <option value="pigmentacao">Pigmentação - R$ 20,00</option>
+                        <option value="luzes">Luzes ou Reflexo - R$ 80,00</option>
+                        <option value="nevou">Nevou - R$ 100,00</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Data *</label>
+                    <input type="date" id="date" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="time">Horário *</label>
+                    <select id="time" required>
+                        <option value="">Selecione horário</option>
+                    </select>
+                </div>
+            </div>
+            <button type="submit" class="submit-btn">Confirmar Agendamento</button>
+        </form>
+        <div id="message" class="message"></div>
+    </div>
+    <footer id="contact">
+        <div class="container">
+            <p>&copy;  MTZ Barber. Todos os direitos reservados.</p>
+            <p>📍 276 Av. Luíz E. Magalhães | ☎️ +55 71 8100-2349</p>
+        </div>
+    </footer>
+    
+</section>
+</main>
