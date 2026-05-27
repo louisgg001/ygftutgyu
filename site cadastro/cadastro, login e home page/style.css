@@ -60,7 +60,7 @@ body {
 
 
 .hero {
-    background: linear-gradient(135deg, #000 0%, #333 100%);
+    background: linear-gradient(to bottom, #030202, #1A1A1A);
     height: 100vh;
     display: flex;
     align-items: center;
@@ -111,7 +111,7 @@ section {
     text-align: center;
     font-size: 2.5rem;
     margin-bottom: 3rem;
-    color: #000;
+    color: #FFD700;
     position: relative;
 }
 
@@ -129,7 +129,7 @@ section {
 
 .services {
     background: #030202;
-    background-color: grey;
+    background: linear-gradient(to bottom, #1A1A1A, #030202);
 }
 
 .services-grid {
@@ -160,7 +160,7 @@ section {
 .service-card h3 {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
-    color: #7b8f25;
+    color: #FFD700;
 }
 
 .service-card p {
@@ -171,8 +171,7 @@ section {
 
 /* Schedule Form */
 .schedule {
-    background: linear-gradient(135deg, #000 0%, #333 100%);
-    color: white;
+    background: linear-gradient(to bottom,#030202, #1A1A1A);
 }
 
 .schedule-form {
